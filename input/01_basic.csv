@@ -1,0 +1,5 @@
+# time_quantum=2, cs_overhead=1
+pid,arrival_time,burst_sequence
+P1,0,CPU:3;IO:2;CPU:1
+P2,1,CPU:3
+P3,2,CPU:2
